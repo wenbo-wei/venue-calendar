@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-11-30T02:44:36.037905+00:00",
+  "updated_at": "2026-12-01T09:58:05.352770+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -144,7 +144,7 @@ window.AI_CONFERENCES = {
           "link": "https://cvpr.thecvf.com/Conferences/2027",
           "link_kind": "edition",
           "official_page_announced": true,
-          "discovery_status": "retained",
+          "discovery_status": "verified",
           "timeline": [
             {
               "deadline": "2026-11-16 23:59:59",
@@ -153,7 +153,7 @@ window.AI_CONFERENCES = {
           ],
           "timezone": "UTC-12",
           "deadline_source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-          "deadline_status": "retained",
+          "deadline_status": "verified",
           "date": "TBD",
           "place": "Seattle WA",
           "place_status": "verified",
@@ -308,7 +308,7 @@ window.AI_CONFERENCES = {
           "link": "https://iccv.thecvf.com/Conferences/2027",
           "link_kind": "edition",
           "official_page_announced": true,
-          "discovery_status": "retained",
+          "discovery_status": "verified",
           "timeline": [],
           "timezone": "UTC-12",
           "deadline_source_url": null,
@@ -370,7 +370,7 @@ window.AI_CONFERENCES = {
           "link": "https://iclr.cc/Conferences/2027",
           "link_kind": "edition",
           "official_page_announced": true,
-          "discovery_status": "retained",
+          "discovery_status": "verified",
           "timeline": [
             {
               "deadline": "2026-09-25 23:59:59",
@@ -379,7 +379,7 @@ window.AI_CONFERENCES = {
           ],
           "timezone": "UTC-12",
           "deadline_source_url": "https://iclr.cc/Conferences/2027/Dates",
-          "deadline_status": "retained",
+          "deadline_status": "verified",
           "date": "TBD",
           "place": "California",
           "place_status": "verified",
@@ -441,7 +441,7 @@ window.AI_CONFERENCES = {
           "link": "https://icml.cc/Conferences/2027",
           "link_kind": "edition",
           "official_page_announced": true,
-          "discovery_status": "retained",
+          "discovery_status": "verified",
           "timeline": [
             {
               "deadline": "2027-01-22 23:59:59",
@@ -450,7 +450,7 @@ window.AI_CONFERENCES = {
           ],
           "timezone": "UTC-12",
           "deadline_source_url": "https://icml.cc/Conferences/2027/Dates",
-          "deadline_status": "retained",
+          "deadline_status": "verified",
           "date": "TBD",
           "place": "Rio de Janeiro, Brazil",
           "place_status": "verified",
@@ -544,7 +544,7 @@ window.AI_CONFERENCES = {
           "link": "https://wacv.thecvf.com/Conferences/2027",
           "link_kind": "edition",
           "official_page_announced": true,
-          "discovery_status": "retained",
+          "discovery_status": "verified",
           "timeline": [
             {
               "deadline": "2026-08-28 23:59:59",
@@ -553,7 +553,7 @@ window.AI_CONFERENCES = {
           ],
           "timezone": "UTC-12",
           "deadline_source_url": "https://wacv.thecvf.com/Conferences/2027/Dates",
-          "deadline_status": "retained",
+          "deadline_status": "verified",
           "date": "TBD",
           "place": "Disney Springs, Buena Vista, FL",
           "place_status": "verified",
