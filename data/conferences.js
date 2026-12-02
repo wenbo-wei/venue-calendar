@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-01T09:58:05.352770+00:00",
+  "updated_at": "2026-12-02T16:50:11.200367+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -270,7 +270,7 @@ window.AI_CONFERENCES = {
         {
           "year": 2027,
           "id": "icassp27",
-          "link": "https://2027.ieeeicassp.org/",
+          "link": "https://2027.ieeeicassp.org",
           "link_kind": "edition",
           "official_page_announced": true,
           "discovery_status": "verified",
@@ -285,11 +285,11 @@ window.AI_CONFERENCES = {
           "date": "TBD",
           "place": "Visa Information",
           "place_status": "verified",
-          "location_source_url": "https://2027.ieeeicassp.org/"
+          "location_source_url": "https://2027.ieeeicassp.org"
         }
       ],
-      "latest_link": "https://2027.ieeeicassp.org/",
-      "official_url": "https://2027.ieeeicassp.org/",
+      "latest_link": "https://2027.ieeeicassp.org",
+      "official_url": "https://2027.ieeeicassp.org",
       "series_url": "https://signalprocessingsociety.org/events/conferences",
       "next_year": 2027,
       "source_category": "official",
