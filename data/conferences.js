@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-02T16:50:11.200367+00:00",
+  "updated_at": "2026-12-03T21:00:19.626973+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -177,22 +177,22 @@ window.AI_CONFERENCES = {
         {
           "year": 2027,
           "id": "ecai27",
-          "link": "https://www.eurai.org/ecai",
-          "link_kind": "series",
-          "official_page_announced": false,
-          "discovery_status": "search_unavailable",
+          "link": "https://ecai2027.org/",
+          "link_kind": "edition",
+          "official_page_announced": true,
+          "discovery_status": "verified",
           "timeline": [],
           "timezone": "UTC-12",
           "deadline_source_url": null,
           "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "TBD",
-          "place_status": "not_detected",
-          "location_source_url": null
+          "place": "Athens, Greece",
+          "place_status": "verified",
+          "location_source_url": "https://ecai2027.org/"
         }
       ],
-      "latest_link": "https://www.eurai.org/ecai",
-      "official_url": null,
+      "latest_link": "https://ecai2027.org/",
+      "official_url": "https://ecai2027.org/",
       "series_url": "https://www.eurai.org/ecai",
       "next_year": 2027,
       "source_category": "official",
