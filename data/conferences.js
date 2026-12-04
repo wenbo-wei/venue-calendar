@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-03T21:00:19.626973+00:00",
+  "updated_at": "2026-12-04T10:41:22.941124+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -181,10 +181,15 @@ window.AI_CONFERENCES = {
           "link_kind": "edition",
           "official_page_announced": true,
           "discovery_status": "verified",
-          "timeline": [],
+          "timeline": [
+            {
+              "deadline": "2027-04-30 23:59:59",
+              "abstract_deadline": "2027-04-26 23:59:59"
+            }
+          ],
           "timezone": "UTC-12",
-          "deadline_source_url": null,
-          "deadline_status": "not_detected",
+          "deadline_source_url": "https://ecai2027.org/calls/main-track.html",
+          "deadline_status": "verified",
           "date": "TBD",
           "place": "Athens, Greece",
           "place_status": "verified",
