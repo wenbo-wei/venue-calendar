@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-04T10:41:22.941124+00:00",
+  "updated_at": "2026-12-05T02:55:49.479826+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -188,7 +188,7 @@ window.AI_CONFERENCES = {
             }
           ],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://ecai2027.org/calls/main-track.html",
+          "deadline_source_url": "https://ecai2027.org/calls/pais-track.html",
           "deadline_status": "verified",
           "date": "TBD",
           "place": "Athens, Greece",
