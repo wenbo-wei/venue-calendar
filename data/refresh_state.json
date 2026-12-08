@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T02:37:21.768753+00:00",
+  "checked_at": "2026-12-08T07:08:44.481416+00:00",
   "changed": false,
   "venues": {
     "aaai": {
@@ -8,28 +8,35 @@
       "series_url": "https://aaai.org/conference/aaai/",
       "year": 2027,
       "status": "verified",
-      "error": "https://aaai.org/membership/aaaix-2026-events/: previous edition bootstrap failed: edition link does not establish a conference homepage; search brave: HTTP 429",
+      "error": "https://aaai.org/membership/aaaix-2026-events/: previous edition bootstrap failed: edition link does not establish a conference homepage; search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429; search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429",
       "discovered_from": "https://aaai.org/conference/aaai/",
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
-        "search_status": "partial",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
+        "search_status": "unavailable",
         "candidate_count": 1
       },
       "search_attempts": [
         {
           "provider": "duckduckgo_lite",
           "url": "https://lite.duckduckgo.com/lite/?q=AAAI+2027+official+conference",
-          "status": "ok",
-          "result_count": 6,
+          "status": "blocked",
+          "error": "search provider requested human verification",
+          "query": "AAAI 2027 official conference"
+        },
+        {
+          "provider": "brave",
+          "url": "https://search.brave.com/search?q=AAAI+2027+official+conference&source=web",
+          "status": "error",
+          "error": "HTTP 429",
           "query": "AAAI 2027 official conference"
         },
         {
           "provider": "duckduckgo_lite",
           "url": "https://lite.duckduckgo.com/lite/?q=AAAI+2027+official+conference+%28site%3Aaaai.org%29",
-          "status": "irrelevant_results",
-          "result_count": 0,
+          "status": "blocked",
+          "error": "search provider requested human verification",
           "query": "AAAI 2027 official conference (site:aaai.org)"
         },
         {
@@ -40,38 +47,12 @@
           "query": "AAAI 2027 official conference (site:aaai.org)"
         }
       ],
-      "unverified_candidates": [
-        {
-          "url": "https://www.internationalconference.info/event/aaai-27-2027",
-          "discovered_from": "AAAI 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        },
-        {
-          "url": "https://world-wide.org/conference/aaai-27",
-          "discovered_from": "AAAI 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        },
-        {
-          "url": "https://aaai.getregistered.net/aaai-conference-2027",
-          "discovered_from": "AAAI 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        },
-        {
-          "url": "https://conventions.io/conference/aaai-27-conference-on-artificial-intelligence",
-          "discovered_from": "AAAI 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        },
-        {
-          "url": "https://journalsworld.com/conference/aaai-2027-the-forty-first-aaai-conference-on-artificial-intelligence-aaai/",
-          "discovered_from": "AAAI 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        }
-      ],
+      "unverified_candidates": [],
       "official_history": [
         {
           "year": 2027,
           "official_url": "https://aaai.org/conference/aaai/aaai-27/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://aaai.org/conference/aaai/",
           "discovery_method": "last_verified",
           "provenance": [
@@ -92,7 +73,7 @@
           "evidence": "Forty-first Conference on Artificial Intelligence"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2026-07-28 23:59:00",
         "abstract_deadline": "2026-07-21 23:59:00"
@@ -107,7 +88,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -119,7 +100,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -136,7 +117,7 @@
         "precision": "locality",
         "evidence": "February 16 – February 23, 2027 | Montréal, Canada",
         "source_url": "https://aaai.org/conference/aaai/aaai-27/",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -146,21 +127,28 @@
       "series_url": "https://www.acmmm.org/",
       "year": 2027,
       "status": "verified",
-      "error": "search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429",
+      "error": "search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429; search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429",
       "discovered_from": "https://www.acmmm.org/",
       "discovery_method": "official_hub_link",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
-        "search_status": "partial",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
+        "search_status": "unavailable",
         "candidate_count": 1
       },
       "search_attempts": [
         {
           "provider": "duckduckgo_lite",
           "url": "https://lite.duckduckgo.com/lite/?q=ACM+MM+2027+official+conference",
-          "status": "ok",
-          "result_count": 4,
+          "status": "blocked",
+          "error": "search provider requested human verification",
+          "query": "ACM MM 2027 official conference"
+        },
+        {
+          "provider": "brave",
+          "url": "https://search.brave.com/search?q=ACM+MM+2027+official+conference&source=web",
+          "status": "error",
+          "error": "HTTP 429",
           "query": "ACM MM 2027 official conference"
         },
         {
@@ -178,23 +166,12 @@
           "query": "ACM MM 2027 official conference (site:www.acmmm.org OR site:2027.acmmm.org OR site:acmmm.org)"
         }
       ],
-      "unverified_candidates": [
-        {
-          "url": "https://ccfddl.com/venues/cg/acm-mm-2027/",
-          "discovered_from": "ACM MM 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        },
-        {
-          "url": "https://trybibby.com/conference-deadlines/acm-mm-2027",
-          "discovered_from": "ACM MM 2027 official conference",
-          "reason": "search result has no verified official-source reference"
-        }
-      ],
+      "unverified_candidates": [],
       "official_history": [
         {
           "year": 2027,
           "official_url": "https://2027.acmmm.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://www.acmmm.org/",
           "discovery_method": "official_hub_link",
           "provenance": [
@@ -217,7 +194,7 @@
           "link_label": "ACM MM 2027"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {},
       "deadline_evidence": {},
       "deadline_status": "not_detected",
@@ -232,7 +209,7 @@
         "precision": "locality",
         "evidence": "Counting down to the opening day, 8 November 2027, Hong Kong Time (UTC+8)",
         "source_url": "https://2027.acmmm.org/",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -247,7 +224,7 @@
       "discovery_method": null,
       "discovery_status": "search_unavailable",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -304,7 +281,7 @@
       "discovery_method": null,
       "discovery_status": "search_unavailable",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -361,7 +338,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -400,7 +377,7 @@
         {
           "year": 2027,
           "official_url": "https://cvpr.thecvf.com/Conferences/2027",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://cvpr.thecvf.com/",
           "discovery_method": "last_verified",
           "provenance": [
@@ -421,7 +398,7 @@
           "evidence": "2027"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2026-11-16 23:59:59",
         "abstract_deadline": "2026-11-10 23:59:59"
@@ -436,7 +413,7 @@
           "source_timezone": "UTC",
           "timezone_source": "page",
           "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -448,16 +425,15 @@
           "source_timezone": "UTC",
           "timezone_source": "page",
           "source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
       "deadline_status": "verified",
       "deadline_pages": [
-        "https://cvpr.thecvf.com/accounts/login?nextp=/Conferences/2027/Dates",
         "https://cvpr.thecvf.com/Conferences/2027/Dates",
         "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-        "https://cvpr.thecvf.com/accounts/login_by_email?nextp=/Conferences/2027/Dates",
+        "https://cvpr.thecvf.com/set_timezone?nextp=/Conferences/2027/Dates",
         "https://cvpr.thecvf.com/Conferences/2027"
       ],
       "timezone": "UTC-12",
@@ -468,7 +444,7 @@
         "precision": "locality",
         "evidence": "Seattle WA",
         "source_url": "https://cvpr.thecvf.com/Conferences/2027",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -483,7 +459,7 @@
       "discovery_method": "official_announcement_link",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -522,7 +498,7 @@
         {
           "year": 2027,
           "official_url": "https://ecai2027.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://www.eurai.org/applications/ecai-call-papers",
           "discovery_method": "official_announcement_link",
           "provenance": [
@@ -557,7 +533,7 @@
           "link_label": "ECAI 2027 website"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2027-04-30 23:59:59",
         "abstract_deadline": "2027-04-26 23:59:59"
@@ -572,7 +548,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://ecai2027.org/calls/pais-track.html",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -584,7 +560,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://ecai2027.org/calls/pais-track.html",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -602,7 +578,7 @@
         "precision": "locality",
         "evidence": "2–7 October 2027 · Athens, Greece",
         "source_url": "https://ecai2027.org/",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -617,7 +593,7 @@
       "discovery_method": null,
       "discovery_status": "search_unavailable",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -674,7 +650,7 @@
       "discovery_method": null,
       "discovery_status": "search_unavailable",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -727,11 +703,11 @@
       "year": 2027,
       "status": "verified",
       "error": "search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429; search duckduckgo_lite: search provider requested human verification; search brave: HTTP 429",
-      "discovered_from": "https://signalprocessingsociety.org/index.php/events/attend-an-event",
+      "discovered_from": "https://signalprocessingsociety.org/events/attend-an-event",
       "discovery_method": "official_announcement_link",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -770,18 +746,18 @@
         {
           "year": 2027,
           "official_url": "https://2027.ieeeicassp.org",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
-          "discovered_from": "https://signalprocessingsociety.org/index.php/events/attend-an-event",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
+          "discovered_from": "https://signalprocessingsociety.org/events/attend-an-event",
           "discovery_method": "official_announcement_link",
           "provenance": [
             {
               "url": "https://signalprocessingsociety.org/events/conferences",
               "method": "official_hub_link",
-              "target_url": "https://signalprocessingsociety.org/index.php/events/attend-an-event",
+              "target_url": "https://signalprocessingsociety.org/events/attend-an-event",
               "evidence": "Upcoming Conferences & Events"
             },
             {
-              "url": "https://signalprocessingsociety.org/index.php/events/attend-an-event",
+              "url": "https://signalprocessingsociety.org/events/attend-an-event",
               "method": "official_announcement_link",
               "target_url": "https://2027.ieeeicassp.org",
               "evidence": "ICASSP 2027",
@@ -794,18 +770,18 @@
         {
           "url": "https://signalprocessingsociety.org/events/conferences",
           "method": "official_hub_link",
-          "target_url": "https://signalprocessingsociety.org/index.php/events/attend-an-event",
+          "target_url": "https://signalprocessingsociety.org/events/attend-an-event",
           "evidence": "Upcoming Conferences & Events"
         },
         {
-          "url": "https://signalprocessingsociety.org/index.php/events/attend-an-event",
+          "url": "https://signalprocessingsociety.org/events/attend-an-event",
           "method": "official_announcement_link",
           "target_url": "https://2027.ieeeicassp.org",
           "evidence": "ICASSP 2027",
           "link_label": "ICASSP 2027"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2026-09-23 23:59:59"
       },
@@ -819,7 +795,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "registry",
           "source_url": "https://2027.ieeeicassp.org/call-for-papers/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -839,7 +815,7 @@
         "precision": "locality",
         "evidence": "Venue: Visa Information",
         "source_url": "https://2027.ieeeicassp.org",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -854,7 +830,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -893,7 +869,7 @@
         {
           "year": 2027,
           "official_url": "https://iccv.thecvf.com/Conferences/2027",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://iccv.thecvf.com/Conferences/2027",
           "discovery_method": "last_verified",
           "provenance": [
@@ -914,7 +890,7 @@
           "evidence": "Skip to yearly menu bar"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {},
       "deadline_evidence": {},
       "deadline_status": "not_detected",
@@ -931,7 +907,7 @@
         "precision": "locality",
         "evidence": "Hong Kong Convention and Expo Center",
         "source_url": "https://iccv.thecvf.com/Conferences/2027",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -946,7 +922,7 @@
       "discovery_method": "previous_edition_link",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -985,7 +961,7 @@
         {
           "year": 2027,
           "official_url": "https://2027.ieeeicip.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://2027.ieeeicip.org/",
           "discovery_method": "previous_edition_link",
           "provenance": [
@@ -1106,7 +1082,7 @@
           "link_label": "2027 IEEE International Conference on Image Processing 2027 IEEE International Conference on Image Processing 2027 IEEE International Conference on Image Processing"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {},
       "deadline_evidence": {},
       "deadline_status": "not_detected",
@@ -1123,7 +1099,7 @@
         "precision": "locality",
         "evidence": "29 November – 3 December 2027, Singapore",
         "source_url": "https://2027.ieeeicip.org/",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -1138,7 +1114,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -1177,7 +1153,7 @@
         {
           "year": 2027,
           "official_url": "https://iclr.cc/Conferences/2027",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://iclr.cc/Conferences/2027",
           "discovery_method": "last_verified",
           "provenance": [
@@ -1200,7 +1176,7 @@
           "link_label": "Skip to yearly menu bar"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2026-09-25 23:59:59",
         "abstract_deadline": "2026-09-18 23:59:59"
@@ -1215,7 +1191,7 @@
           "source_timezone": "UTC",
           "timezone_source": "page",
           "source_url": "https://iclr.cc/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -1227,7 +1203,7 @@
           "source_timezone": "UTC",
           "timezone_source": "page",
           "source_url": "https://iclr.cc/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -1246,7 +1222,7 @@
         "precision": "locality",
         "evidence": "California",
         "source_url": "https://iclr.cc/Conferences/2027",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -1261,7 +1237,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -1300,7 +1276,7 @@
         {
           "year": 2027,
           "official_url": "https://2027.ieeeicme.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://signalprocessingsociety.org/events/conferences",
           "discovery_method": "last_verified",
           "provenance": [
@@ -1319,7 +1295,7 @@
           "target_url": "https://2027.ieeeicme.org/"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2026-11-27 11:59:00"
       },
@@ -1333,7 +1309,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://2027.ieeeicme.org/about/important-dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -1353,7 +1329,7 @@
         "precision": "locality",
         "evidence": "Venue: The location of the conference",
         "source_url": "https://2027.ieeeicme.org/",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -1368,7 +1344,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -1407,7 +1383,7 @@
         {
           "year": 2027,
           "official_url": "https://icml.cc/Conferences/2027",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://icml.cc/",
           "discovery_method": "last_verified",
           "provenance": [
@@ -1426,7 +1402,7 @@
           "target_url": "https://icml.cc/Conferences/2027"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2027-01-22 23:59:59",
         "abstract_deadline": "2027-01-14 23:59:59"
@@ -1441,7 +1417,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://icml.cc/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -1453,7 +1429,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://icml.cc/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -1472,7 +1448,7 @@
         "precision": "region",
         "evidence": "2027 -- Rio de Janeiro, Brazil",
         "source_url": "https://icml.cc/Conferences/FutureMeetings",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -1487,7 +1463,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -1526,7 +1502,7 @@
         {
           "year": 2027,
           "official_url": "https://2027.ijcai.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://www.ijcai.org/",
           "discovery_method": "last_verified",
           "provenance": [
@@ -1545,7 +1521,7 @@
           "target_url": "https://2027.ijcai.org/"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2027-01-11 23:59:59",
         "abstract_deadline": "2027-01-04 23:59:59"
@@ -1560,7 +1536,7 @@
           "source_timezone": "AoE",
           "timezone_source": "page",
           "source_url": "https://2027.ijcai.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -1572,7 +1548,7 @@
           "source_timezone": "AoE",
           "timezone_source": "page",
           "source_url": "https://2027.ijcai.org/",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -1589,7 +1565,7 @@
         "precision": "locality",
         "evidence": "IJCAI-27 will be held from August 7th until August 13, 2027 in Kyoto, Japan and from August 15th until August 17, 2027 in Hengqin, China. We are looking forward to welcoming you there.",
         "source_url": "https://ijcai.org/",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -1604,7 +1580,7 @@
       "discovery_method": null,
       "discovery_status": "search_unavailable",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -1654,7 +1630,7 @@
         "precision": "region",
         "evidence": "2027 -- Europe",
         "source_url": "https://neurips.cc/Conferences/FutureMeetings",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     },
@@ -1669,7 +1645,7 @@
       "discovery_method": "last_verified",
       "discovery_status": "verified",
       "discovery_details": {
-        "checked_at": "2026-12-07T02:37:21.768753+00:00",
+        "checked_at": "2026-12-08T07:08:44.481416+00:00",
         "search_status": "unavailable",
         "candidate_count": 1
       },
@@ -1708,7 +1684,7 @@
         {
           "year": 2027,
           "official_url": "https://wacv.thecvf.com/Conferences/2027",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "discovered_from": "https://wacv.thecvf.com/",
           "discovery_method": "last_verified",
           "provenance": [
@@ -1735,7 +1711,7 @@
           "target_url": "https://wacv.thecvf.com/Conferences/2027"
         }
       ],
-      "verified_at": "2026-12-07T02:37:21.768753+00:00",
+      "verified_at": "2026-12-08T07:08:44.481416+00:00",
       "deadlines": {
         "deadline": "2026-08-28 23:59:59",
         "abstract_deadline": "2026-08-21 23:59:59"
@@ -1750,7 +1726,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://wacv.thecvf.com/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         },
         "abstract_deadline": {
@@ -1762,7 +1738,7 @@
           "source_timezone": "UTC-12",
           "timezone_source": "page",
           "source_url": "https://wacv.thecvf.com/Conferences/2027/Dates",
-          "verified_at": "2026-12-07T02:37:21.768753+00:00",
+          "verified_at": "2026-12-08T07:08:44.481416+00:00",
           "status": "verified"
         }
       },
@@ -1782,7 +1758,7 @@
         "precision": "locality",
         "evidence": "Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027",
         "source_url": "https://wacv.thecvf.com/Conferences/2027",
-        "verified_at": "2026-12-07T02:37:21.768753+00:00"
+        "verified_at": "2026-12-08T07:08:44.481416+00:00"
       },
       "pending_location": null
     }
