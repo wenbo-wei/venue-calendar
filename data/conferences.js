@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-15T15:27:19.404281+00:00",
+  "updated_at": "2026-12-16T09:30:39.313685+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -491,7 +491,7 @@ window.AI_CONFERENCES = {
           ],
           "timezone": "UTC-12",
           "deadline_source_url": "https://2027.ijcai.org/",
-          "deadline_status": "verified",
+          "deadline_status": "retained",
           "date": "TBD",
           "place": "Kyoto, Japan; Hengqin, China",
           "place_status": "verified",
