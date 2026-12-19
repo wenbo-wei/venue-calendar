@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-18T00:42:45.820925+00:00",
+  "updated_at": "2026-12-19T00:36:51.173415+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -244,10 +244,10 @@ window.AI_CONFERENCES = {
         {
           "year": 2027,
           "id": "emnlp27",
-          "link": "https://sigdat.org/",
-          "link_kind": "series",
-          "official_page_announced": false,
-          "discovery_status": "search_unavailable",
+          "link": "https://2027.emnlp.org/",
+          "link_kind": "edition",
+          "official_page_announced": true,
+          "discovery_status": "verified",
           "timeline": [],
           "timezone": "UTC-12",
           "deadline_source_url": null,
@@ -258,8 +258,8 @@ window.AI_CONFERENCES = {
           "location_source_url": null
         }
       ],
-      "latest_link": "https://sigdat.org/",
-      "official_url": null,
+      "latest_link": "https://2027.emnlp.org/",
+      "official_url": "https://2027.emnlp.org/",
       "series_url": "https://sigdat.org/",
       "next_year": 2027,
       "source_category": "official",
