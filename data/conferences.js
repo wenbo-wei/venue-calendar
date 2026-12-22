@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-21T00:27:14.466058+00:00",
+  "updated_at": "2026-12-22T02:42:42.080861+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -79,22 +79,22 @@ window.AI_CONFERENCES = {
         {
           "year": 2027,
           "id": "bmvc27",
-          "link": "https://www.bmva.org/bmvc",
-          "link_kind": "series",
-          "official_page_announced": false,
-          "discovery_status": "search_unavailable",
+          "link": "https://bmvc2027.bmva.org/",
+          "link_kind": "edition",
+          "official_page_announced": true,
+          "discovery_status": "verified",
           "timeline": [],
           "timezone": "UTC-12",
           "deadline_source_url": null,
           "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "TBD",
-          "place_status": "not_detected",
-          "location_source_url": null
+          "place": "Bath, UK",
+          "place_status": "verified",
+          "location_source_url": "https://bmvc2027.bmva.org/"
         }
       ],
-      "latest_link": "https://www.bmva.org/bmvc",
-      "official_url": null,
+      "latest_link": "https://bmvc2027.bmva.org/",
+      "official_url": "https://bmvc2027.bmva.org/",
       "series_url": "https://www.bmva.org/bmvc",
       "next_year": 2027,
       "source_category": "official",
@@ -314,10 +314,14 @@ window.AI_CONFERENCES = {
           "link_kind": "edition",
           "official_page_announced": true,
           "discovery_status": "verified",
-          "timeline": [],
+          "timeline": [
+            {
+              "deadline": "2027-03-11 23:59:59"
+            }
+          ],
           "timezone": "UTC-12",
-          "deadline_source_url": null,
-          "deadline_status": "not_detected",
+          "deadline_source_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
+          "deadline_status": "verified",
           "date": "TBD",
           "place": "Hong Kong Convention and Expo Center",
           "place_status": "verified",
