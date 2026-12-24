@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-23T01:27:19.340715+00:00",
+  "updated_at": "2026-12-24T01:31:24.535700+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -390,7 +390,7 @@ window.AI_CONFERENCES = {
           "deadline_source_url": "https://iclr.cc/Conferences/2027/Dates",
           "deadline_status": "verified",
           "date": "TBD",
-          "place": "California",
+          "place": "Moscone Center, San Francisco CA USA",
           "place_status": "verified",
           "location_source_url": "https://iclr.cc/Conferences/2027"
         }
