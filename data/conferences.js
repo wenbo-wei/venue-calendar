@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-30T01:54:02.225654+00:00",
+  "updated_at": "2026-12-31T01:44:35.293652+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
