@@ -1,5 +1,5 @@
 window.AI_CONFERENCES = {
-  "updated_at": "2026-12-31T01:44:35.293652+00:00",
+  "updated_at": "2027-01-01T01:55:59.401449+00:00",
   "upstream": "verified official conference websites",
   "venues": [
     {
@@ -10,31 +10,26 @@ window.AI_CONFERENCES = {
       },
       "confs": [
         {
-          "year": 2027,
-          "id": "aaai27",
-          "link": "https://aaai.org/conference/aaai/aaai-27/",
-          "link_kind": "edition",
-          "official_page_announced": true,
-          "discovery_status": "verified",
-          "timeline": [
-            {
-              "deadline": "2026-07-28 23:59:00",
-              "abstract_deadline": "2026-07-21 23:59:00"
-            }
-          ],
+          "year": 2028,
+          "id": "aaai28",
+          "link": "https://aaai.org/conference/aaai/",
+          "link_kind": "series",
+          "official_page_announced": false,
+          "discovery_status": "unverified_candidates",
+          "timeline": [],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
-          "deadline_status": "verified",
+          "deadline_source_url": null,
+          "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "Montréal, Canada",
-          "place_status": "verified",
-          "location_source_url": "https://aaai.org/conference/aaai/aaai-27/"
+          "place": "TBD",
+          "place_status": "not_detected",
+          "location_source_url": null
         }
       ],
-      "latest_link": "https://aaai.org/conference/aaai/aaai-27/",
-      "official_url": "https://aaai.org/conference/aaai/aaai-27/",
+      "latest_link": "https://aaai.org/conference/aaai/",
+      "official_url": null,
       "series_url": "https://aaai.org/conference/aaai/",
-      "next_year": 2027,
+      "next_year": 2028,
       "source_category": "official",
       "source_slug": "aaai"
     },
@@ -139,31 +134,26 @@ window.AI_CONFERENCES = {
       },
       "confs": [
         {
-          "year": 2027,
-          "id": "cvpr27",
-          "link": "https://cvpr.thecvf.com/Conferences/2027",
-          "link_kind": "edition",
-          "official_page_announced": true,
-          "discovery_status": "verified",
-          "timeline": [
-            {
-              "deadline": "2026-11-16 23:59:59",
-              "abstract_deadline": "2026-11-10 23:59:59"
-            }
-          ],
+          "year": 2028,
+          "id": "cvpr28",
+          "link": "https://cvpr.thecvf.com/",
+          "link_kind": "series",
+          "official_page_announced": false,
+          "discovery_status": "search_unavailable",
+          "timeline": [],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-          "deadline_status": "verified",
+          "deadline_source_url": null,
+          "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "Seattle WA",
-          "place_status": "verified",
-          "location_source_url": "https://cvpr.thecvf.com/Conferences/2027"
+          "place": "TBD",
+          "place_status": "not_detected",
+          "location_source_url": null
         }
       ],
-      "latest_link": "https://cvpr.thecvf.com/Conferences/2027",
-      "official_url": "https://cvpr.thecvf.com/Conferences/2027",
+      "latest_link": "https://cvpr.thecvf.com/",
+      "official_url": null,
       "series_url": "https://cvpr.thecvf.com/",
-      "next_year": 2027,
+      "next_year": 2028,
       "source_category": "official",
       "source_slug": "cvpr"
     },
@@ -273,30 +263,26 @@ window.AI_CONFERENCES = {
       },
       "confs": [
         {
-          "year": 2027,
-          "id": "icassp27",
-          "link": "https://2027.ieeeicassp.org",
+          "year": 2028,
+          "id": "icassp28",
+          "link": "https://2028.ieeeicassp.org/",
           "link_kind": "edition",
           "official_page_announced": true,
           "discovery_status": "verified",
-          "timeline": [
-            {
-              "deadline": "2026-09-23 23:59:59"
-            }
-          ],
+          "timeline": [],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://2027.ieeeicassp.org/call-for-papers/",
-          "deadline_status": "verified",
+          "deadline_source_url": null,
+          "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "Visa Information",
+          "place": "Tokyo, Japan",
           "place_status": "verified",
-          "location_source_url": "https://2027.ieeeicassp.org"
+          "location_source_url": "https://2028.ieeeicassp.org/"
         }
       ],
-      "latest_link": "https://2027.ieeeicassp.org",
-      "official_url": "https://2027.ieeeicassp.org",
+      "latest_link": "https://2028.ieeeicassp.org/",
+      "official_url": "https://2028.ieeeicassp.org/",
       "series_url": "https://signalprocessingsociety.org/events/conferences",
-      "next_year": 2027,
+      "next_year": 2028,
       "source_category": "official",
       "source_slug": "icassp"
     },
@@ -374,31 +360,26 @@ window.AI_CONFERENCES = {
       },
       "confs": [
         {
-          "year": 2027,
-          "id": "iclr27",
-          "link": "https://iclr.cc/Conferences/2027",
-          "link_kind": "edition",
-          "official_page_announced": true,
-          "discovery_status": "verified",
-          "timeline": [
-            {
-              "deadline": "2026-09-25 23:59:59",
-              "abstract_deadline": "2026-09-18 23:59:59"
-            }
-          ],
+          "year": 2028,
+          "id": "iclr28",
+          "link": "https://iclr.cc/",
+          "link_kind": "series",
+          "official_page_announced": false,
+          "discovery_status": "search_unavailable",
+          "timeline": [],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://iclr.cc/Conferences/2027/Dates",
-          "deadline_status": "verified",
+          "deadline_source_url": null,
+          "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "Moscone Center, San Francisco CA USA",
-          "place_status": "verified",
-          "location_source_url": "https://iclr.cc/Conferences/2027"
+          "place": "TBD",
+          "place_status": "not_detected",
+          "location_source_url": null
         }
       ],
-      "latest_link": "https://iclr.cc/Conferences/2027",
-      "official_url": "https://iclr.cc/Conferences/2027",
+      "latest_link": "https://iclr.cc/",
+      "official_url": null,
       "series_url": "https://iclr.cc/",
-      "next_year": 2027,
+      "next_year": 2028,
       "source_category": "official",
       "source_slug": "iclr"
     },
@@ -410,30 +391,26 @@ window.AI_CONFERENCES = {
       },
       "confs": [
         {
-          "year": 2027,
-          "id": "icme27",
-          "link": "https://2027.ieeeicme.org/",
-          "link_kind": "edition",
-          "official_page_announced": true,
-          "discovery_status": "verified",
-          "timeline": [
-            {
-              "deadline": "2026-11-27 11:59:00"
-            }
-          ],
+          "year": 2028,
+          "id": "icme28",
+          "link": "https://signalprocessingsociety.org/events/conferences",
+          "link_kind": "series",
+          "official_page_announced": false,
+          "discovery_status": "unverified_candidates",
+          "timeline": [],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://2027.ieeeicme.org/about/important-dates",
-          "deadline_status": "verified",
+          "deadline_source_url": null,
+          "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "The location of the conference",
-          "place_status": "verified",
-          "location_source_url": "https://2027.ieeeicme.org/"
+          "place": "TBD",
+          "place_status": "not_detected",
+          "location_source_url": null
         }
       ],
-      "latest_link": "https://2027.ieeeicme.org/",
-      "official_url": "https://2027.ieeeicme.org/",
+      "latest_link": "https://signalprocessingsociety.org/events/conferences",
+      "official_url": null,
       "series_url": "https://signalprocessingsociety.org/events/conferences",
-      "next_year": 2027,
+      "next_year": 2028,
       "source_category": "official",
       "source_slug": "icme"
     },
@@ -548,31 +525,26 @@ window.AI_CONFERENCES = {
       },
       "confs": [
         {
-          "year": 2027,
-          "id": "wacv27",
-          "link": "https://wacv.thecvf.com/Conferences/2027",
-          "link_kind": "edition",
-          "official_page_announced": true,
-          "discovery_status": "verified",
-          "timeline": [
-            {
-              "deadline": "2026-08-28 23:59:59",
-              "abstract_deadline": "2026-08-21 23:59:59"
-            }
-          ],
+          "year": 2028,
+          "id": "wacv28",
+          "link": "https://wacv.thecvf.com/",
+          "link_kind": "series",
+          "official_page_announced": false,
+          "discovery_status": "search_unavailable",
+          "timeline": [],
           "timezone": "UTC-12",
-          "deadline_source_url": "https://wacv.thecvf.com/Conferences/2027/Dates",
-          "deadline_status": "verified",
+          "deadline_source_url": null,
+          "deadline_status": "not_detected",
           "date": "TBD",
-          "place": "Disney Springs, Buena Vista, FL",
-          "place_status": "verified",
-          "location_source_url": "https://wacv.thecvf.com/Conferences/2027"
+          "place": "TBD",
+          "place_status": "not_detected",
+          "location_source_url": null
         }
       ],
-      "latest_link": "https://wacv.thecvf.com/Conferences/2027",
-      "official_url": "https://wacv.thecvf.com/Conferences/2027",
+      "latest_link": "https://wacv.thecvf.com/",
+      "official_url": null,
       "series_url": "https://wacv.thecvf.com/",
-      "next_year": 2027,
+      "next_year": 2028,
       "source_category": "official",
       "source_slug": "wacv"
     }
